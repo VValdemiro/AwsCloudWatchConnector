@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AwsCloudWatchConnector.Tests/AwsCloudWatchConnector.Tests.csproj" />
+    <Project Path="src/AwsCloudWatchConnector/AwsCloudWatchConnector.csproj" />
+  </Folder>
+</Solution>

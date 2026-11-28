@@ -1,0 +1,33 @@
+# .NET build artefacts
+bin/
+obj/
+
+# Publish output and upload package
+publish/
+*.zip
+
+# Visual Studio / VS Code / Kiro IDE
+.vs/
+.vscode/
+.kiro/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+packages/
+
+# OS artefacts
+Thumbs.db
+.DS_Store
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
